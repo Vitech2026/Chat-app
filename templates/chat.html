@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Chat</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>{{ room }}</h1>
+
+<p>Вы вошли как {{ username }}</p>
+
+<a href="/rooms">Комнаты</a>
+|
+<a href="/logout">Выйти</a>
+
+<hr>
+
+<div id="messages"></div>
+
+<input
+type="text"
+id="message"
+placeholder="Введите сообщение"
+>
+
+<button onclick="sendMessage()">
+Отправить
+</button>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

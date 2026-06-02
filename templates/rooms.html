@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Комнаты</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Комнаты</h1>
+
+<ul>
+{% for room in rooms %}
+<li>
+    <a href="/join/{{ room }}">{{ room }}</a>
+</li>
+{% endfor %}
+</ul>
+
+<h2>Создать комнату</h2>
+
+<form method="POST">
+
+    <input
+        type="text"
+        name="room"
+        placeholder="Название комнаты"
+    >
+
+    <button>
+        Создать
+    </button>
+
+</form>
+
+<br>
+
+<a href="/logout">
+    Выйти
+</a>
+
+</body>
+</html>
